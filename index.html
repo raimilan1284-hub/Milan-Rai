@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Milan Rai - Personal Website</title>
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, Helvetica, sans-serif;
+        background: #f7f7f7;
+        color: #333;
+    }
+
+    header {
+        text-align: center;
+        padding: 40px 20px;
+        background: linear-gradient(135deg, #007bff, #00bcd4);
+        color: white;
+    }
+
+    header img {
+        width: 150px;
+        height: 150px;
+        object-fit: cover;
+        border-radius: 50%;
+        border: 4px solid white;
+        margin-bottom: 15px;
+    }
+
+    nav {
+        text-align: center;
+        background: #333;
+        padding: 10px 0;
+    }
+    nav a {
+        color: white;
+        margin: 0 15px;
+        text-decoration: none;
+        font-weight: bold;
+    }
+    nav a:hover {
+        color: #00bcd4;
+    }
+
+    section {
+        padding: 40px 20px;
+        max-width: 900px;
+        margin: auto;
+    }
+
+    h2 {
+        color: #007bff;
+        border-left: 5px solid #007bff;
+        padding-left: 10px;
+    }
+
+    .values span {
+        display: inline-block;
+        background: #007bff;
+        color: white;
+        padding: 8px 15px;
+        margin: 6px;
+        border-radius: 20px;
+    }
+
+    .services li {
+        background: white;
+        padding: 12px;
+        margin: 8px 0;
+        border-left: 4px solid #007bff;
+        border-radius: 6px;
+    }
+
+    footer {
+        background: #333;
+        color: white;
+        padding: 20px;
+        text-align: center;
+    }
+    footer a {
+        color: #00bcd4;
+        text-decoration: none;
+        margin: 0 10px;
+    }
+</style>
+</head>
+
+<body>
+
+<header>
+    <img src="image.jpeg" alt="Profile Picture" />
+    <h1>Milan Rai</h1>
+    <h3>HeadTeacher • Content Creator</h3>
+    <p>Address: Halesi Tuwachung-11, Khotang-Nepal</p>
+    <p>Achievements: 144k+ YouTube Subscribers</p>
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#values">Core Values</a>
+    <a href="#services">Services</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="about">
+    <h2>About Me</h2>
+    <p>
+        I'm a Government Permanent Teacher with 10 years of teaching experience.  
+        I'm also a YouTube content creator where I share useful technical knowledge.  
+        Feel free to explore my website and learn technical things from my services.
+    </p>
+</section>
+
+<section id="values">
+    <h2>My Core Values</h2>
+    <div class="values">
+        <span>Transparent</span>
+        <span>Truth-Driven</span>
+        <span>Collaborative</span>
+    </div>
+</section>
+
+<section id="services">
+    <h2>My Services</h2>
+    <ul class="services">
+        <li>Computer Training</li>
+        <li>Teacher Service Communication Preparation Classes</li>
+        <li>Simple AI Training</li>
+    </ul>
+</section>
+
+<section id="contact">
+    <h2>Contact</h2>
+    <p>Email: <a href="mailto:milanrai283@gmail.com">milanrai283@gmail.com</a></p>
+
+    <p>
+        <a href="https://facebook.com/milan.rai.129142" target="_blank">Facebook</a> |
+        <a href="https://www.youtube.com/@NepaliGyanSagar-q3w" target="_blank">YouTube</a> |
+        <a href="https://x.com/raimilan1284" target="_blank">Twitter / X</a> |
+        <a href="https://instagram.com/milanrai283" target="_blank">Instagram</a>
+    </p>
+</section>
+
+<footer>
+    © 2025 Milan Rai. All Rights Reserved.
+</footer>
+
+<script>
+// Smooth scroll animation
+document.querySelectorAll('nav a').forEach(link => {
+    link.addEventListener('click', function(e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href'))
+            .scrollIntoView({ behavior: 'smooth' });
+    });
+});
+</script>
+
+</body>
+</html>
